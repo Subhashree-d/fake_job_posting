@@ -1,0 +1,42 @@
+
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (if large/private)
+data/
+*.csv
+*.xlsx
+
+
+# Logs
+*.log
+
+# Streamlit cache
+.streamlit/
+.cache/
+
+# System / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.bak
